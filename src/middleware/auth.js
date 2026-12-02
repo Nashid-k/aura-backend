@@ -1,7 +1,7 @@
 import jwt from 'jsonwebtoken';
 import User from '../modules/auth/models/User.js';
 
-const JWT_SECRET = process.env.JWT_SECRET || 'aura-local-secret';
+const JWT_SECRET = process.env.JWT_SECRET;
 
 export async function authMiddleware(request, response, next) {
   const header = request.headers.authorization || '';
